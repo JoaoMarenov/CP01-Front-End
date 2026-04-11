@@ -1,95 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Limelight&display=swap');
+@import url("https://fonts.googleapis.com/css2? family-Poppinssdisplay- swap");
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  background: #dcd6dd;
+    background-color: #d9d9d9;
+    font-family: Arial, sans-serif;
 }
 
-/* HEADER */
-.header {
-  background: #0d3b4c;
-  color: white;
-  padding: 20px;
+
+.wrapper {
+    width: 380px;
+    margin: 20px auto;
+    background-color: #ececec;
 }
 
-.header h1 {
-  font-size: 18px;
+
+.Titulo0 {
+    background-color: #1a5068;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    padding: 12px 16px;
+    display: block;
+    font-family: "Limelight", sans-serif;
 }
 
-/* HERO */
-.hero {
-  height: 200px;
-  background: url('https://picsum.photos/1200/400') center/cover no-repeat;
+
+img[alt="Paisagem Praia"] {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
 }
 
-/* CONTAINER */
-.container {
-  padding: 30px;
+
+.content {
+    padding: 16px;
 }
 
-h2 {
-  margin-top: 20px;
-  color: #0d3b4c;
+
+.Titulo, .Titulo-texto, .Titulo-topico, .galeria, .contato {
+    display: block;
+    color: #1a5068;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #1a5068;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+    margin-top: 18px;
+    font-family: "Limelight", sans-serif;
 }
 
-p {
-  margin: 10px 0;
-  color: #333;
+.Titulo { margin-top: 0; }
+
+
+.Titulo1, .Titulo-texto1, .Titulo-texto2, .Titulo-texto3 {
+    display: block;
+    font-size: 11px;
+    color: #444;
+    line-height: 1.7;
+    margin-bottom: 8px;
+    font-family: "Poppins", sans-serif
 }
 
-/* FLEX TEXTO + IMAGEM */
-.flex {
-  display: flex;
-  gap: 20px;
-  align-items: center;
+
+.section-img {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
 }
 
-.flex img {
-  border-radius: 10px;
+.section-img .texts { flex: 1; }
+
+img[alt="Paisagem Casa na Praia"] {
+    width: 140px;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
 }
 
-/* CARDS */
+
 .cards {
-  display: flex;
-  gap: 15px;
-  margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 8px;
 }
 
-.card {
-  background: #4e7a8c;
-  color: white;
-  padding: 15px;
-  border-radius: 10px;
-  flex: 1;
+.Titulo-topico1, .Titulo-topico2, .Titulo-topico3 {
+    flex: 1;
+    background-color: #8ea8b8;
+    border-radius: 6px;
+    padding: 10px 12px;
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #1a3a4a;
+    font-family: "Limelight", sans-serif;
 }
 
-/* GALERIA */
+.valor-topico1, .valor-topico2 {
+    display: block;
+    font-size: 11px;
+    font-weight: normal;
+    color: #1a3a4a;
+    margin-top: 4px;
+    font-family: "Poppins", sans-serif
+}
+
+
 .gallery {
-  display: flex;
-  gap: 15px;
-  margin-top: 15px;
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
 }
 
-.gallery img {
-  width: 100%;
-  max-width: 120px;
-  border-radius: 15px;
+.surf, .porto, .mar, .morros {
+    flex: 1;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
 }
 
-/* CONTATO */
-.contact {
-  margin-top: 10px;
+
+.email, .telefone, .local {
+    display: block;
+    font-size: 12px;
+    color: #444;
+    padding: 3px 0 3px 22px;
+    position: relative;
+    font-family: "Poppins", sans-serif
 }
 
-/* FOOTER */
+.email::before    { content: "✉";  position: absolute; left: 0; }
+.telefone::before { content: "☎";  position: absolute; left: 0; }
+.local::before    { content: "📍"; position: absolute; left: 0; font-size: 11px; }
+
+
 .footer {
-  background: #0d3b4c;
-  color: white;
-  text-align: center;
-  padding: 15px;
-  margin-top: 30px;
+    background-color: #1a5068;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 20px;
+}
+
+.footer p {
+    color: white;
+    font-size: 12px;
 }
